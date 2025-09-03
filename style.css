@@ -1,0 +1,282 @@
+body {
+    font-family: 'Cairo', Arial, sans-serif;
+    background: #f6f6f6;
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+    transition: background 0.2s, color 0.2s;
+}
+
+#login-section,
+#main-app {
+    background: #fff;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    width: 95%;
+    max-width: 530px;
+    box-shadow: 0 2px 15px #bdbdbd;
+}
+
+#login-section h2 {
+    color: #0288d1;
+}
+
+input,
+select,
+textarea {
+    width: 98%;
+    margin: 9px 0;
+    padding: 7px;
+    border-radius: 7px;
+    border: 1px solid #bbb;
+    font-size: 15px;
+}
+
+button {
+    background: #0288d1;
+    color: #fff;
+    border: none;
+    padding: 8px 24px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 8px 0;
+    font-size: 16px;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #01579b;
+}
+
+footer {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.project,
+.task,
+.user,
+.client {
+    background: #e0f7fa;
+    margin: 11px 0;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.project.archived,
+.task.archived {
+    opacity: 0.5;
+    background: #f9e0e0;
+}
+
+.task {
+    background: #fffde7;
+}
+
+.comment,
+.chat-msg {
+    background: #fce4ec;
+    padding: 5px 10px;
+    border-radius: 7px;
+    margin: 6px 0;
+    font-size: 13px;
+}
+
+.chat-box {
+    background: #f8f8f8;
+    border-radius: 10px;
+    padding: 14px;
+    margin: 9px 0;
+    max-height: 250px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+}
+
+.chat-msg.owner {
+    background: #ffe0b2;
+}
+
+.chat-msg.employee {
+    background: #c8e6c9;
+}
+
+.chat-msg.client {
+    background: #fce4ec;
+}
+
+.chat-meta {
+    font-size: 12px;
+    color: #888;
+}
+
+#user-bar {
+    background: #0288d1;
+    color: #fff;
+    padding: 7px 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    text-align: right;
+}
+
+.notify {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    left: 10px;
+    z-index: 9999;
+    background: #43a047;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 17px;
+    display: none;
+    box-shadow: 0 2px 15px #0288d1a0;
+}
+
+.notify.error {
+    background: #e53935;
+}
+
+.stats-box {
+    background: #e3e3e3;
+    border-radius: 12px;
+    padding: 8px 14px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+#search-bar {
+    margin-bottom: 10px;
+}
+
+input[type="search"] {
+    width: 80%;
+    padding: 7px;
+    border-radius: 7px;
+    border: 1px solid #bbb;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.toggle-theme {
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+.modal {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 2px 20px #0288d1a8;
+    padding: 22px;
+    position: fixed;
+    top: 13%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2000;
+    max-width: 95vw;
+    min-width: 320px;
+}
+
+.project-files {
+    margin: 8px 0;
+}
+
+.file-link {
+    display: inline-block;
+    background: #e3f2fd;
+    padding: 3px 8px;
+    border-radius: 5px;
+    margin: 3px;
+    font-size: 14px;
+    text-decoration: none;
+    color: #0069c0;
+}
+
+.file-link:hover {
+    background: #bbdefb;
+}
+
+.receipt {
+    background: #e0e0e0;
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin: 7px 0;
+    font-size: 14px;
+    color: #333;
+}
+
+@media (max-width: 600px) {
+
+    #login-section,
+    #main-app {
+        padding: 10px;
+        max-width: 99%;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+        font-size: 14px;
+    }
+
+    .chat-box {
+        max-height: 160px;
+    }
+}
+
+body.night {
+    background: #222 !important;
+    color: #eee !important;
+}
+
+body.night #login-section,
+body.night #main-app,
+body.night .modal,
+body.night .project,
+body.night .task,
+body.night .chat-box,
+body.night .stats-box {
+    background: #232323 !important;
+    color: #eee !important;
+}
+
+body.night .project,
+body.night .task {
+    border: 1px solid #666;
+}
+
+body.night .file-link {
+    background: #333;
+    color: #90caf9;
+}
+
+body.night .file-link:hover {
+    background: #444;
+}
+
+body.night .comment,
+body.night .chat-msg {
+    background: #424242;
+    color: #eee;
+}
+
+body.night .chat-msg.owner {
+    background: #ffe0b2;
+}
+
+body.night .chat-msg.employee {
+    background: #388e3c;
+    color: #fff;
+}
+
+body.night .chat-msg.client {
+    background: #ad1457;
+    color: #fff;
+}
+
+body.night .notify {
+    background: #212121;
+}
